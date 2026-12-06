@@ -1,0 +1,9 @@
+# Maven build output
+/target/
+/.mvn/target/
+
+# Local editor and macOS files
+/.idea/
+*.iml
+/.vscode/settings.json
+.DS_Store
